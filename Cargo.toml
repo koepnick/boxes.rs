@@ -1,0 +1,26 @@
+[build]
+target = "x86_64-unknown-linux-musl"
+
+[package]
+name = "boxforge"
+version = "0.1.0"
+edition = "2021"
+description = "A TUI for generating laser-cut box outlines (SVG/DXF) with kerf-aware finger joints, living hinges, and cut-path optimization."
+license = "MIT"
+
+[dependencies]
+ratatui = "0.26"
+crossterm = "0.27"
+serde = { version = "1", features = ["derive"] }
+toml = "=0.8.12"
+anyhow = "1"
+base64 = "0.22"
+indexmap = "=2.2.6"
+
+[profile.release]
+strip = true
+lto = true
+opt-level = "z"
+
+[target.x86_64-unkonwn-linux-musl]
+rustflags = ["-C", "target-feature=+crt-static"]

@@ -1,0 +1,33 @@
+# Material presets. Selecting a material in the TUI ('m') applies its
+# thickness and kerf. Kerf = total beam width removed; calibrate with a
+# test cut on your machine for best joint fit.
+
+[[material]]
+name = "Plywood 3mm"
+thickness = 3.0
+kerf = 0.15
+
+[[material]]
+name = "Plywood 6mm"
+thickness = 6.0
+kerf = 0.20
+
+[[material]]
+name = "MDF 3mm"
+thickness = 3.0
+kerf = 0.18
+
+[[material]]
+name = "Acrylic 3mm"
+thickness = 3.0
+kerf = 0.10
+
+[[material]]
+name = "Acrylic 5mm"
+thickness = 5.0
+kerf = 0.12
+
+[[material]]
+name = "Cardboard 2mm"
+thickness = 2.0
+kerf = 0.25

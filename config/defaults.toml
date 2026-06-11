@@ -1,0 +1,16 @@
+# Startup parameters. All optional; anything omitted uses built-in defaults.
+
+design        = "Open Tray"     # "Closed Box" | "Open Tray" | "Divided Tray" | "Hinged Box"
+width         = 120.0           # outer X, mm
+depth         = 80.0            # outer Y, mm
+height        = 50.0            # outer Z, mm
+finger_width  = 12.0            # target finger size, mm
+material      = "Plywood 3mm"   # must match a name in materials.toml
+spacing       = 2.0             # gap between parts on the sheet; 0 = shared-edge cuts
+dividers      = 2               # Divided Tray only
+hinge_columns = 12              # Hinged Box living-hinge density
+hex_vents     = false           # hexagonal ventilation pattern
+
+# Export
+output_dir = "."
+file_stem  = "box"
